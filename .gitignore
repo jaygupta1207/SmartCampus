@@ -1,0 +1,23 @@
+
+# Eclipse files
+.metadata/
+.settings/
+
+# Compiled files
+build/
+bin/
+*.class
+
+# Secrets and configuration
+.env
+.env.*
+!.env.example
+email.properties
+*.properties
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,161 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<title>SmartCampus - Email Verified</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #1e1b4b, #4f46e5);
+
+    padding: 20px;
+}
+
+.success-container {
+    width: 450px;
+    background: white;
+    border-radius: 24px;
+    padding: 45px 40px;
+    text-align: center;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.30);
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 35px;
+}
+
+.logo span {
+    color: #6366f1;
+}
+
+.success-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 25px;
+
+    border-radius: 50%;
+    background: #dcfce7;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 40px;
+}
+
+.success-container h1 {
+    font-size: 28px;
+    color: #111827;
+    margin-bottom: 15px;
+}
+
+.success-message {
+    color: #6b7280;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.action-btn {
+    display: inline-block;
+    width: 100%;
+
+    padding: 15px 20px;
+
+    border-radius: 12px;
+
+    background: linear-gradient(90deg, #4f46e5, #7c3aed);
+
+    color: white;
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition: 0.2s;
+}
+
+.action-btn:hover {
+    transform: translateY(-1px);
+
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.30);
+}
+
+.help-text {
+    margin-top: 22px;
+
+    color: #9ca3af;
+
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+
+    .success-container {
+        width: 100%;
+        padding: 35px 25px;
+    }
+
+    .success-container h1 {
+        font-size: 24px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="success-container">
+
+    <div class="logo">
+        Smart<span>Campus</span>
+    </div>
+
+    <div class="success-icon">
+        ✓
+    </div>
+
+    <h1>Email Verified!</h1>
+
+    <p class="success-message">
+        Your college email has been successfully verified.
+        Your SmartCampus account is now active.
+    </p>
+
+    <a href="login.jsp" class="action-btn">
+        Go to Login
+    </a>
+
+    <p class="help-text">
+        You can now log in using your registered college email.
+    </p>
+
+</div>
+
+</body>
+</html>
